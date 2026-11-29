@@ -2,7 +2,7 @@
 
 ## Hi, I build modding tools for Forza Horizon 1
 
-I make tools for the Xbox 360 version of **Forza Horizon (2012)**: a car editor, texture and string-table tools, and research into the game's file formats. Everything runs on Windows (or Xenia) and works with your own copy of the game.
+I make tools for the Xbox 360 version of **Forza Horizon (2012)**: a car editor, texture and string-table tools, and research into the game's file formats. Everything works with your own copy of the game; nothing from the game is included.
 
 ## Projects
 

@@ -8,9 +8,9 @@ I make tools for the Xbox 360 version of **Forza Horizon (2012)**: a car editor,
 
 | Project | What it does |
 |---|---|
-| [**ForzaPartTool**](https://github.com/ryry2515/ForzaPartTool) | Windows desktop editor for FH1 cars: 3D viewer, part editing, custom models, DLC export, plus Python libraries for the game's file formats. |
-| [**forza-str-tool**](https://github.com/ryry2515/forza-str-tool) | Command-line tool to read, search, diff and edit FH1 `.str` string tables (car names and menu text), with JSON and CSV export. No dependencies. |
-| [**forza-xds-tool**](https://github.com/ryry2515/forza-xds-tool) | View, convert and edit FH1 `.xds` textures and `.xdc` profile thumbnails (DXT5 and 8888 to PNG and back). |
+| [**ForzaPartTool**](https://github.com/ryry2515/ForzaPartTool) | Desktop editor for FH1 cars: 3D viewer, part editing, custom models, DLC export, plus Python libraries for the game's file formats. Windows app; runs in a browser on macOS and Linux. |
+| [**forza-xds-tool**](https://github.com/ryry2515/forza-xds-tool) | View, convert and edit FH1 `.xds` textures and `.xdc` thumbnails. Compare two textures, make contact sheets, batch-convert folders. Windows, macOS and Linux. |
+| [**forza-str-tool**](https://github.com/ryry2515/forza-str-tool) | Command-line tool for FH1 `.str` string tables (car names, menu text): search a folder, bulk replace, merge, validate, export to JSON/CSV/TSV. No dependencies. Windows, macOS and Linux. |
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white">
